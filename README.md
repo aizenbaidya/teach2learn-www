@@ -1,2 +1,5 @@
-# Acknowledgements
-- This site uses the NES.css library for the cool styling
+# teach2learn-www
+
+## Acknowledgements
+
+This site uses the [NES.css](https://github.com/nostalgic-css/NES.css) framework by @BcRikko and [others](https://github.com/nostalgic-css/NES.css/graphs/contributors) for the delightful styling.
