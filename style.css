@@ -6,7 +6,7 @@ body {
     background-color: #f2f0ef;
 }
 
-html,
+/* html,
 body {
     scrollbar-width: none;
     -ms-overflow-style: none;
@@ -15,4 +15,4 @@ body {
 html::-webkit-scrollbar,
 body::-webkit-scrollbar {
     display: none;
-}
+} */
