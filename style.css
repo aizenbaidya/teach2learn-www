@@ -6,13 +6,6 @@ body {
     background-color: #f2f0ef;
 }
 
-/* html,
-body {
-    scrollbar-width: none;
-    -ms-overflow-style: none;
+h4 {
+    scroll-margin-top: 1rem;
 }
-
-html::-webkit-scrollbar,
-body::-webkit-scrollbar {
-    display: none;
-} */
