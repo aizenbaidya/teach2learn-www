@@ -1,8 +1,10 @@
-const apple = "./img/apples/apple.svg";
-const apple2 = "./img/apples/apple2.svg";
-const apple3 = "./img/apples/apple3.svg";
+import apple from "./img/apples/apple.svg";
+import apple2 from "./img/apples/apple2.svg";
+import apple3 from "./img/apples/apple3.svg";
+
 const appleSprites = [apple, apple2, apple3];
 const appleImg = document.getElementById("appleImg");
+
 let index = 0;
 
 if (appleImg) {
